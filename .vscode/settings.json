@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "fm.h": "c",
+        "main.h": "c",
+        "ipdalg.h": "c",
+        "initializer_list": "c",
+        "xstring": "c",
+        "xutility": "c",
+        "limits": "c",
+        "utility": "c"
+    }
+}
